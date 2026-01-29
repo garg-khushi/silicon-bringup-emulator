@@ -1,0 +1,135 @@
+[
+  {
+    "stage": "RESET",
+    "ok": true,
+    "duration_ms": 53,
+    "state": {
+      "reset_done": true,
+      "rom_done": false,
+      "fw_loaded": false,
+      "init_done": false,
+      "enumerated": false,
+      "mem_trained": false,
+      "ready": false,
+      "pcie_enumerated_devices": 0,
+      "ecc_ce": 0,
+      "pcie_aer": 0,
+      "temp_c": 60.0,
+      "freq_ghz": 2.8
+    }
+  },
+  {
+    "stage": "ROM",
+    "ok": true,
+    "duration_ms": 54,
+    "state": {
+      "reset_done": true,
+      "rom_done": true,
+      "fw_loaded": false,
+      "init_done": false,
+      "enumerated": false,
+      "mem_trained": false,
+      "ready": false,
+      "pcie_enumerated_devices": 0,
+      "ecc_ce": 0,
+      "pcie_aer": 0,
+      "temp_c": 60.0,
+      "freq_ghz": 2.8
+    }
+  },
+  {
+    "stage": "FW_LOAD",
+    "ok": true,
+    "duration_ms": 83,
+    "state": {
+      "reset_done": true,
+      "rom_done": true,
+      "fw_loaded": true,
+      "init_done": false,
+      "enumerated": false,
+      "mem_trained": false,
+      "ready": false,
+      "pcie_enumerated_devices": 0,
+      "ecc_ce": 0,
+      "pcie_aer": 0,
+      "temp_c": 60.0,
+      "freq_ghz": 2.8
+    }
+  },
+  {
+    "stage": "INIT",
+    "ok": true,
+    "duration_ms": 75,
+    "state": {
+      "reset_done": true,
+      "rom_done": true,
+      "fw_loaded": true,
+      "init_done": true,
+      "enumerated": false,
+      "mem_trained": false,
+      "ready": false,
+      "pcie_enumerated_devices": 0,
+      "ecc_ce": 0,
+      "pcie_aer": 0,
+      "temp_c": 60.0,
+      "freq_ghz": 2.8
+    }
+  },
+  {
+    "stage": "ENUM",
+    "ok": true,
+    "duration_ms": 63,
+    "state": {
+      "reset_done": true,
+      "rom_done": true,
+      "fw_loaded": true,
+      "init_done": true,
+      "enumerated": true,
+      "mem_trained": false,
+      "ready": false,
+      "pcie_enumerated_devices": 2,
+      "ecc_ce": 0,
+      "pcie_aer": 0,
+      "temp_c": 60.0,
+      "freq_ghz": 2.8
+    }
+  },
+  {
+    "stage": "MEM_TRAIN",
+    "ok": true,
+    "duration_ms": 94,
+    "state": {
+      "reset_done": true,
+      "rom_done": true,
+      "fw_loaded": true,
+      "init_done": true,
+      "enumerated": true,
+      "mem_trained": true,
+      "ready": false,
+      "pcie_enumerated_devices": 2,
+      "ecc_ce": 0,
+      "pcie_aer": 0,
+      "temp_c": 60.0,
+      "freq_ghz": 2.8
+    }
+  },
+  {
+    "stage": "READY",
+    "ok": true,
+    "duration_ms": 0,
+    "state": {
+      "reset_done": true,
+      "rom_done": true,
+      "fw_loaded": true,
+      "init_done": true,
+      "enumerated": true,
+      "mem_trained": true,
+      "ready": true,
+      "pcie_enumerated_devices": 2,
+      "ecc_ce": 0,
+      "pcie_aer": 0,
+      "temp_c": 60.0,
+      "freq_ghz": 2.8
+    }
+  }
+]

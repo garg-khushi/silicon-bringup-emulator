@@ -1,0 +1,14 @@
+{"ts": "2026-01-29T18:52:02.523499+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_start:RESET", "fields": {}}
+{"ts": "2026-01-29T18:52:02.576792+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_end:RESET", "fields": {"ok": true, "ms": 53}}
+{"ts": "2026-01-29T18:52:02.577113+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_start:ROM", "fields": {}}
+{"ts": "2026-01-29T18:52:02.632074+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_end:ROM", "fields": {"ok": true, "ms": 54}}
+{"ts": "2026-01-29T18:52:02.632422+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_start:FW_LOAD", "fields": {}}
+{"ts": "2026-01-29T18:52:02.715581+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_end:FW_LOAD", "fields": {"ok": true, "ms": 83}}
+{"ts": "2026-01-29T18:52:02.715818+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_start:INIT", "fields": {}}
+{"ts": "2026-01-29T18:52:02.790909+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_end:INIT", "fields": {"ok": true, "ms": 75}}
+{"ts": "2026-01-29T18:52:02.791123+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_start:ENUM", "fields": {}}
+{"ts": "2026-01-29T18:52:02.854182+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_end:ENUM", "fields": {"ok": true, "ms": 63}}
+{"ts": "2026-01-29T18:52:02.854680+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_start:MEM_TRAIN", "fields": {}}
+{"ts": "2026-01-29T18:52:02.949372+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_end:MEM_TRAIN", "fields": {"ok": true, "ms": 94}}
+{"ts": "2026-01-29T18:52:02.950115+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_start:READY", "fields": {}}
+{"ts": "2026-01-29T18:52:02.950438+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_end:READY", "fields": {"ok": true, "ms": 0}}

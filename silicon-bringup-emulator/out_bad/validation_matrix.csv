@@ -1,0 +1,7 @@
+test,ok,details
+boot_reaches_ready,True,bringup sequence
+pcie_device_count_matches,True,reg 0x100 got=2 expected=2
+dram_training_done,True,state[mem_trained] got=True expected=True
+ecc_ce_below_threshold,False,reg 0x200 got=120 <= 10
+pcie_aer_below_threshold,False,reg 0x300 got=300 <= 20
+temp_below_limit,False,reg 0x400 got=950 <= 850

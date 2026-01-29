@@ -1,0 +1,136 @@
+{"ts": "2026-01-29T18:47:47.127138+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_start:RESET", "fields": {}}
+{"ts": "2026-01-29T18:47:47.181746+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_end:RESET", "fields": {"ok": true, "ms": 54}}
+{"ts": "2026-01-29T18:47:47.182039+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_start:ROM", "fields": {}}
+{"ts": "2026-01-29T18:47:47.237325+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_end:ROM", "fields": {"ok": true, "ms": 55}}
+{"ts": "2026-01-29T18:47:47.237627+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_start:FW_LOAD", "fields": {}}
+{"ts": "2026-01-29T18:47:47.318235+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_end:FW_LOAD", "fields": {"ok": true, "ms": 80}}
+{"ts": "2026-01-29T18:47:47.318705+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_start:INIT", "fields": {}}
+{"ts": "2026-01-29T18:47:47.394067+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_end:INIT", "fields": {"ok": true, "ms": 75}}
+{"ts": "2026-01-29T18:47:47.394805+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_start:ENUM", "fields": {}}
+{"ts": "2026-01-29T18:47:47.395141+00:00", "host": "host_00", "component": "fault", "stage": "ENUM", "level": "WARN", "msg": "Injected PCIe AER storm", "fields": {"pcie_aer_add": 300}}
+{"ts": "2026-01-29T18:47:47.459091+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_end:ENUM", "fields": {"ok": true, "ms": 64}}
+{"ts": "2026-01-29T18:47:47.459557+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_start:MEM_TRAIN", "fields": {}}
+{"ts": "2026-01-29T18:47:47.459720+00:00", "host": "host_00", "component": "fault", "stage": "MEM_TRAIN", "level": "WARN", "msg": "Injected ECC burst", "fields": {"ecc_ce_add": 120}}
+{"ts": "2026-01-29T18:47:47.459868+00:00", "host": "host_00", "component": "fault", "stage": "MEM_TRAIN", "level": "WARN", "msg": "Injected thermal throttle", "fields": {"temp_c": 95.0, "freq_ghz": 1.2}}
+{"ts": "2026-01-29T18:47:47.554769+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_end:MEM_TRAIN", "fields": {"ok": true, "ms": 95}}
+{"ts": "2026-01-29T18:47:47.555635+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_start:READY", "fields": {}}
+{"ts": "2026-01-29T18:47:47.556226+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_end:READY", "fields": {"ok": true, "ms": 0}}
+{"ts": "2026-01-29T18:52:03.348131+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_start:RESET", "fields": {}}
+{"ts": "2026-01-29T18:52:03.402085+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_end:RESET", "fields": {"ok": true, "ms": 53}}
+{"ts": "2026-01-29T18:52:03.402389+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_start:ROM", "fields": {}}
+{"ts": "2026-01-29T18:52:03.457688+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_end:ROM", "fields": {"ok": true, "ms": 55}}
+{"ts": "2026-01-29T18:52:03.458000+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_start:FW_LOAD", "fields": {}}
+{"ts": "2026-01-29T18:52:03.543191+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_end:FW_LOAD", "fields": {"ok": true, "ms": 85}}
+{"ts": "2026-01-29T18:52:03.543867+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_start:INIT", "fields": {}}
+{"ts": "2026-01-29T18:52:03.615979+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_end:INIT", "fields": {"ok": true, "ms": 72}}
+{"ts": "2026-01-29T18:52:03.616503+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_start:ENUM", "fields": {}}
+{"ts": "2026-01-29T18:52:03.616714+00:00", "host": "host_00", "component": "fault", "stage": "ENUM", "level": "WARN", "msg": "Injected PCIe AER storm", "fields": {"pcie_aer_add": 300}}
+{"ts": "2026-01-29T18:52:03.681071+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_end:ENUM", "fields": {"ok": true, "ms": 64}}
+{"ts": "2026-01-29T18:52:03.681656+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_start:MEM_TRAIN", "fields": {}}
+{"ts": "2026-01-29T18:52:03.681943+00:00", "host": "host_00", "component": "fault", "stage": "MEM_TRAIN", "level": "WARN", "msg": "Injected ECC burst", "fields": {"ecc_ce_add": 120}}
+{"ts": "2026-01-29T18:52:03.682207+00:00", "host": "host_00", "component": "fault", "stage": "MEM_TRAIN", "level": "WARN", "msg": "Injected thermal throttle", "fields": {"temp_c": 95.0, "freq_ghz": 1.2}}
+{"ts": "2026-01-29T18:52:03.775341+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_end:MEM_TRAIN", "fields": {"ok": true, "ms": 93}}
+{"ts": "2026-01-29T18:52:03.775831+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_start:READY", "fields": {}}
+{"ts": "2026-01-29T18:52:03.776114+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_end:READY", "fields": {"ok": true, "ms": 0}}
+{"ts": "2026-01-29T18:54:05.010395+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_start:RESET", "fields": {}}
+{"ts": "2026-01-29T18:54:05.066258+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_end:RESET", "fields": {"ok": true, "ms": 55}}
+{"ts": "2026-01-29T18:54:05.066535+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_start:ROM", "fields": {}}
+{"ts": "2026-01-29T18:54:05.121848+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_end:ROM", "fields": {"ok": true, "ms": 55}}
+{"ts": "2026-01-29T18:54:05.122204+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_start:FW_LOAD", "fields": {}}
+{"ts": "2026-01-29T18:54:05.207553+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_end:FW_LOAD", "fields": {"ok": true, "ms": 85}}
+{"ts": "2026-01-29T18:54:05.208349+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_start:INIT", "fields": {}}
+{"ts": "2026-01-29T18:54:05.283584+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_end:INIT", "fields": {"ok": true, "ms": 75}}
+{"ts": "2026-01-29T18:54:05.284072+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_start:ENUM", "fields": {}}
+{"ts": "2026-01-29T18:54:05.284374+00:00", "host": "host_00", "component": "fault", "stage": "ENUM", "level": "WARN", "msg": "Injected PCIe AER storm", "fields": {"pcie_aer_add": 300}}
+{"ts": "2026-01-29T18:54:05.349629+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_end:ENUM", "fields": {"ok": true, "ms": 65}}
+{"ts": "2026-01-29T18:54:05.350216+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_start:MEM_TRAIN", "fields": {}}
+{"ts": "2026-01-29T18:54:05.350630+00:00", "host": "host_00", "component": "fault", "stage": "MEM_TRAIN", "level": "WARN", "msg": "Injected ECC burst", "fields": {"ecc_ce_add": 120}}
+{"ts": "2026-01-29T18:54:05.351203+00:00", "host": "host_00", "component": "fault", "stage": "MEM_TRAIN", "level": "WARN", "msg": "Injected thermal throttle", "fields": {"temp_c": 95.0, "freq_ghz": 1.2}}
+{"ts": "2026-01-29T18:54:05.446628+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_end:MEM_TRAIN", "fields": {"ok": true, "ms": 96}}
+{"ts": "2026-01-29T18:54:05.447121+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_start:READY", "fields": {}}
+{"ts": "2026-01-29T18:54:05.447500+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_end:READY", "fields": {"ok": true, "ms": 0}}
+{"ts": "2026-01-29T18:55:39.428553+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_start:RESET", "fields": {}}
+{"ts": "2026-01-29T18:55:39.484068+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_end:RESET", "fields": {"ok": true, "ms": 55}}
+{"ts": "2026-01-29T18:55:39.484314+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_start:ROM", "fields": {}}
+{"ts": "2026-01-29T18:55:39.535267+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_end:ROM", "fields": {"ok": true, "ms": 50}}
+{"ts": "2026-01-29T18:55:39.535611+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_start:FW_LOAD", "fields": {}}
+{"ts": "2026-01-29T18:55:39.619077+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_end:FW_LOAD", "fields": {"ok": true, "ms": 83}}
+{"ts": "2026-01-29T18:55:39.619489+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_start:INIT", "fields": {}}
+{"ts": "2026-01-29T18:55:39.726640+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_end:INIT", "fields": {"ok": true, "ms": 106}}
+{"ts": "2026-01-29T18:55:39.727278+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_start:ENUM", "fields": {}}
+{"ts": "2026-01-29T18:55:39.727570+00:00", "host": "host_00", "component": "fault", "stage": "ENUM", "level": "WARN", "msg": "Injected PCIe AER storm", "fields": {"pcie_aer_add": 300}}
+{"ts": "2026-01-29T18:55:39.791883+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_end:ENUM", "fields": {"ok": true, "ms": 64}}
+{"ts": "2026-01-29T18:55:39.792431+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_start:MEM_TRAIN", "fields": {}}
+{"ts": "2026-01-29T18:55:39.792710+00:00", "host": "host_00", "component": "fault", "stage": "MEM_TRAIN", "level": "WARN", "msg": "Injected ECC burst", "fields": {"ecc_ce_add": 120}}
+{"ts": "2026-01-29T18:55:39.792869+00:00", "host": "host_00", "component": "fault", "stage": "MEM_TRAIN", "level": "WARN", "msg": "Injected thermal throttle", "fields": {"temp_c": 95.0, "freq_ghz": 1.2}}
+{"ts": "2026-01-29T18:55:39.886505+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_end:MEM_TRAIN", "fields": {"ok": true, "ms": 94}}
+{"ts": "2026-01-29T18:55:39.887051+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_start:READY", "fields": {}}
+{"ts": "2026-01-29T18:55:39.887306+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_end:READY", "fields": {"ok": true, "ms": 0}}
+{"ts": "2026-01-29T18:56:57.723852+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_start:RESET", "fields": {}}
+{"ts": "2026-01-29T18:56:57.779341+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_end:RESET", "fields": {"ok": true, "ms": 55}}
+{"ts": "2026-01-29T18:56:57.779630+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_start:ROM", "fields": {}}
+{"ts": "2026-01-29T18:56:57.830380+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_end:ROM", "fields": {"ok": true, "ms": 50}}
+{"ts": "2026-01-29T18:56:57.830684+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_start:FW_LOAD", "fields": {}}
+{"ts": "2026-01-29T18:56:57.911713+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_end:FW_LOAD", "fields": {"ok": true, "ms": 81}}
+{"ts": "2026-01-29T18:56:57.912456+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_start:INIT", "fields": {}}
+{"ts": "2026-01-29T18:56:57.985120+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_end:INIT", "fields": {"ok": true, "ms": 72}}
+{"ts": "2026-01-29T18:56:57.985924+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_start:ENUM", "fields": {}}
+{"ts": "2026-01-29T18:56:57.986237+00:00", "host": "host_00", "component": "fault", "stage": "ENUM", "level": "WARN", "msg": "Injected PCIe AER storm", "fields": {"pcie_aer_add": 300}}
+{"ts": "2026-01-29T18:56:58.051682+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_end:ENUM", "fields": {"ok": true, "ms": 65}}
+{"ts": "2026-01-29T18:56:58.052484+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_start:MEM_TRAIN", "fields": {}}
+{"ts": "2026-01-29T18:56:58.052866+00:00", "host": "host_00", "component": "fault", "stage": "MEM_TRAIN", "level": "WARN", "msg": "Injected ECC burst", "fields": {"ecc_ce_add": 120}}
+{"ts": "2026-01-29T18:56:58.053193+00:00", "host": "host_00", "component": "fault", "stage": "MEM_TRAIN", "level": "WARN", "msg": "Injected thermal throttle", "fields": {"temp_c": 95.0, "freq_ghz": 1.2}}
+{"ts": "2026-01-29T18:56:58.145135+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_end:MEM_TRAIN", "fields": {"ok": true, "ms": 92}}
+{"ts": "2026-01-29T18:56:58.145823+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_start:READY", "fields": {}}
+{"ts": "2026-01-29T18:56:58.146182+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_end:READY", "fields": {"ok": true, "ms": 0}}
+{"ts": "2026-01-29T19:00:35.342235+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_start:RESET", "fields": {}}
+{"ts": "2026-01-29T19:00:35.396228+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_end:RESET", "fields": {"ok": true, "ms": 53}}
+{"ts": "2026-01-29T19:00:35.396501+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_start:ROM", "fields": {}}
+{"ts": "2026-01-29T19:00:35.451810+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_end:ROM", "fields": {"ok": true, "ms": 55}}
+{"ts": "2026-01-29T19:00:35.452140+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_start:FW_LOAD", "fields": {}}
+{"ts": "2026-01-29T19:00:35.537473+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_end:FW_LOAD", "fields": {"ok": true, "ms": 85}}
+{"ts": "2026-01-29T19:00:35.538272+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_start:INIT", "fields": {}}
+{"ts": "2026-01-29T19:00:35.609212+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_end:INIT", "fields": {"ok": true, "ms": 70}}
+{"ts": "2026-01-29T19:00:35.609900+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_start:ENUM", "fields": {}}
+{"ts": "2026-01-29T19:00:35.610379+00:00", "host": "host_00", "component": "fault", "stage": "ENUM", "level": "WARN", "msg": "Injected PCIe AER storm", "fields": {"pcie_aer_add": 300}}
+{"ts": "2026-01-29T19:00:35.674864+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_end:ENUM", "fields": {"ok": true, "ms": 64}}
+{"ts": "2026-01-29T19:00:35.675275+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_start:MEM_TRAIN", "fields": {}}
+{"ts": "2026-01-29T19:00:35.675560+00:00", "host": "host_00", "component": "fault", "stage": "MEM_TRAIN", "level": "WARN", "msg": "Injected ECC burst", "fields": {"ecc_ce_add": 120}}
+{"ts": "2026-01-29T19:00:35.675749+00:00", "host": "host_00", "component": "fault", "stage": "MEM_TRAIN", "level": "WARN", "msg": "Injected thermal throttle", "fields": {"temp_c": 95.0, "freq_ghz": 1.2}}
+{"ts": "2026-01-29T19:00:35.767564+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_end:MEM_TRAIN", "fields": {"ok": true, "ms": 92}}
+{"ts": "2026-01-29T19:00:35.768114+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_start:READY", "fields": {}}
+{"ts": "2026-01-29T19:00:35.768414+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_end:READY", "fields": {"ok": true, "ms": 0}}
+{"ts": "2026-01-29T19:02:41.457539+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_start:RESET", "fields": {}}
+{"ts": "2026-01-29T19:02:41.513137+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_end:RESET", "fields": {"ok": true, "ms": 55}}
+{"ts": "2026-01-29T19:02:41.513423+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_start:ROM", "fields": {}}
+{"ts": "2026-01-29T19:02:41.568084+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_end:ROM", "fields": {"ok": true, "ms": 54}}
+{"ts": "2026-01-29T19:02:41.568417+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_start:FW_LOAD", "fields": {}}
+{"ts": "2026-01-29T19:02:41.652615+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_end:FW_LOAD", "fields": {"ok": true, "ms": 84}}
+{"ts": "2026-01-29T19:02:41.653123+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_start:INIT", "fields": {}}
+{"ts": "2026-01-29T19:02:41.726813+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_end:INIT", "fields": {"ok": true, "ms": 73}}
+{"ts": "2026-01-29T19:02:41.727663+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_start:ENUM", "fields": {}}
+{"ts": "2026-01-29T19:02:41.728195+00:00", "host": "host_00", "component": "fault", "stage": "ENUM", "level": "WARN", "msg": "Injected PCIe AER storm", "fields": {"pcie_aer_add": 300}}
+{"ts": "2026-01-29T19:02:41.793474+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_end:ENUM", "fields": {"ok": true, "ms": 65}}
+{"ts": "2026-01-29T19:02:41.794079+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_start:MEM_TRAIN", "fields": {}}
+{"ts": "2026-01-29T19:02:41.794424+00:00", "host": "host_00", "component": "fault", "stage": "MEM_TRAIN", "level": "WARN", "msg": "Injected ECC burst", "fields": {"ecc_ce_add": 120}}
+{"ts": "2026-01-29T19:02:41.794685+00:00", "host": "host_00", "component": "fault", "stage": "MEM_TRAIN", "level": "WARN", "msg": "Injected thermal throttle", "fields": {"temp_c": 95.0, "freq_ghz": 1.2}}
+{"ts": "2026-01-29T19:02:41.886483+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_end:MEM_TRAIN", "fields": {"ok": true, "ms": 92}}
+{"ts": "2026-01-29T19:02:41.887209+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_start:READY", "fields": {}}
+{"ts": "2026-01-29T19:02:41.887467+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_end:READY", "fields": {"ok": true, "ms": 0}}
+{"ts": "2026-01-29T19:05:20.965292+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_start:RESET", "fields": {}}
+{"ts": "2026-01-29T19:05:21.021495+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_end:RESET", "fields": {"ok": true, "ms": 56}}
+{"ts": "2026-01-29T19:05:21.021772+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_start:ROM", "fields": {}}
+{"ts": "2026-01-29T19:05:21.076407+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_end:ROM", "fields": {"ok": true, "ms": 54}}
+{"ts": "2026-01-29T19:05:21.076746+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_start:FW_LOAD", "fields": {}}
+{"ts": "2026-01-29T19:05:21.160909+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_end:FW_LOAD", "fields": {"ok": true, "ms": 84}}
+{"ts": "2026-01-29T19:05:21.161572+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_start:INIT", "fields": {}}
+{"ts": "2026-01-29T19:05:21.235589+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_end:INIT", "fields": {"ok": true, "ms": 73}}
+{"ts": "2026-01-29T19:05:21.236431+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_start:ENUM", "fields": {}}
+{"ts": "2026-01-29T19:05:21.236819+00:00", "host": "host_00", "component": "fault", "stage": "ENUM", "level": "WARN", "msg": "Injected PCIe AER storm", "fields": {"pcie_aer_add": 300}}
+{"ts": "2026-01-29T19:05:21.302181+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_end:ENUM", "fields": {"ok": true, "ms": 65}}
+{"ts": "2026-01-29T19:05:21.303032+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_start:MEM_TRAIN", "fields": {}}
+{"ts": "2026-01-29T19:05:21.303378+00:00", "host": "host_00", "component": "fault", "stage": "MEM_TRAIN", "level": "WARN", "msg": "Injected ECC burst", "fields": {"ecc_ce_add": 120}}
+{"ts": "2026-01-29T19:05:21.303669+00:00", "host": "host_00", "component": "fault", "stage": "MEM_TRAIN", "level": "WARN", "msg": "Injected thermal throttle", "fields": {"temp_c": 95.0, "freq_ghz": 1.2}}
+{"ts": "2026-01-29T19:05:21.398471+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_end:MEM_TRAIN", "fields": {"ok": true, "ms": 95}}
+{"ts": "2026-01-29T19:05:21.399092+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_start:READY", "fields": {}}
+{"ts": "2026-01-29T19:05:21.399383+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_end:READY", "fields": {"ok": true, "ms": 0}}

@@ -1,0 +1,2 @@
+[console_scripts]
+bringup = bringup_emulator.cli:main

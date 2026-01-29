@@ -1,0 +1,57 @@
+{"ts": "2026-01-28T13:52:28.688415+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_start:RESET", "fields": {}}
+{"ts": "2026-01-28T13:52:28.740138+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_end:RESET", "fields": {"ok": true, "ms": 51}}
+{"ts": "2026-01-28T13:52:28.740638+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_start:ROM", "fields": {}}
+{"ts": "2026-01-28T13:52:28.795918+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_end:ROM", "fields": {"ok": true, "ms": 55}}
+{"ts": "2026-01-28T13:52:28.796235+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_start:FW_LOAD", "fields": {}}
+{"ts": "2026-01-28T13:52:28.881680+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_end:FW_LOAD", "fields": {"ok": true, "ms": 85}}
+{"ts": "2026-01-28T13:52:28.882381+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_start:INIT", "fields": {}}
+{"ts": "2026-01-28T13:52:28.955083+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_end:INIT", "fields": {"ok": true, "ms": 72}}
+{"ts": "2026-01-28T13:52:28.956756+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_start:ENUM", "fields": {}}
+{"ts": "2026-01-28T13:52:29.018700+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_end:ENUM", "fields": {"ok": true, "ms": 61}}
+{"ts": "2026-01-28T13:52:29.019335+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_start:MEM_TRAIN", "fields": {}}
+{"ts": "2026-01-28T13:52:29.113819+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_end:MEM_TRAIN", "fields": {"ok": true, "ms": 94}}
+{"ts": "2026-01-28T13:52:29.114810+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_start:READY", "fields": {}}
+{"ts": "2026-01-28T13:52:29.115703+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_end:READY", "fields": {"ok": true, "ms": 0}}
+{"ts": "2026-01-28T13:59:23.320111+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_start:RESET", "fields": {}}
+{"ts": "2026-01-28T13:59:23.375561+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_end:RESET", "fields": {"ok": true, "ms": 55}}
+{"ts": "2026-01-28T13:59:23.375727+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_start:ROM", "fields": {}}
+{"ts": "2026-01-28T13:59:23.430838+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_end:ROM", "fields": {"ok": true, "ms": 55}}
+{"ts": "2026-01-28T13:59:23.431021+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_start:FW_LOAD", "fields": {}}
+{"ts": "2026-01-28T13:59:23.516424+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_end:FW_LOAD", "fields": {"ok": true, "ms": 85}}
+{"ts": "2026-01-28T13:59:23.517170+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_start:INIT", "fields": {}}
+{"ts": "2026-01-28T13:59:23.591847+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_end:INIT", "fields": {"ok": true, "ms": 74}}
+{"ts": "2026-01-28T13:59:23.592590+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_start:ENUM", "fields": {}}
+{"ts": "2026-01-28T13:59:23.657924+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_end:ENUM", "fields": {"ok": true, "ms": 65}}
+{"ts": "2026-01-28T13:59:23.658872+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_start:MEM_TRAIN", "fields": {}}
+{"ts": "2026-01-28T13:59:23.659224+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_end:MEM_TRAIN", "fields": {"ok": true, "ms": 0}}
+{"ts": "2026-01-28T13:59:23.659517+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_start:READY", "fields": {}}
+{"ts": "2026-01-28T13:59:23.659807+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "ERROR", "msg": "stage_error:READY", "fields": {"error": "READY requires mem_trained"}}
+{"ts": "2026-01-28T13:59:23.660078+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_end:READY", "fields": {"ok": false, "ms": 0}}
+{"ts": "2026-01-28T14:04:54.649050+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_start:RESET", "fields": {}}
+{"ts": "2026-01-28T14:04:54.704484+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_end:RESET", "fields": {"ok": true, "ms": 55}}
+{"ts": "2026-01-28T14:04:54.704579+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_start:ROM", "fields": {}}
+{"ts": "2026-01-28T14:04:54.759072+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_end:ROM", "fields": {"ok": true, "ms": 54}}
+{"ts": "2026-01-28T14:04:54.759279+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_start:FW_LOAD", "fields": {}}
+{"ts": "2026-01-28T14:04:54.844522+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_end:FW_LOAD", "fields": {"ok": true, "ms": 85}}
+{"ts": "2026-01-28T14:04:54.845426+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_start:INIT", "fields": {}}
+{"ts": "2026-01-28T14:04:54.920666+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_end:INIT", "fields": {"ok": true, "ms": 75}}
+{"ts": "2026-01-28T14:04:54.921908+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_start:ENUM", "fields": {}}
+{"ts": "2026-01-28T14:04:54.987160+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_end:ENUM", "fields": {"ok": true, "ms": 65}}
+{"ts": "2026-01-28T14:04:54.988071+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_start:MEM_TRAIN", "fields": {}}
+{"ts": "2026-01-28T14:04:55.080020+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_end:MEM_TRAIN", "fields": {"ok": true, "ms": 91}}
+{"ts": "2026-01-28T14:04:55.081006+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_start:READY", "fields": {}}
+{"ts": "2026-01-28T14:04:55.081356+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_end:READY", "fields": {"ok": true, "ms": 0}}
+{"ts": "2026-01-29T18:46:38.205691+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_start:RESET", "fields": {}}
+{"ts": "2026-01-29T18:46:38.256763+00:00", "host": "host_00", "component": "bringup", "stage": "RESET", "level": "INFO", "msg": "stage_end:RESET", "fields": {"ok": true, "ms": 51}}
+{"ts": "2026-01-29T18:46:38.257004+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_start:ROM", "fields": {}}
+{"ts": "2026-01-29T18:46:38.312137+00:00", "host": "host_00", "component": "bringup", "stage": "ROM", "level": "INFO", "msg": "stage_end:ROM", "fields": {"ok": true, "ms": 55}}
+{"ts": "2026-01-29T18:46:38.312426+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_start:FW_LOAD", "fields": {}}
+{"ts": "2026-01-29T18:46:38.397678+00:00", "host": "host_00", "component": "bringup", "stage": "FW_LOAD", "level": "INFO", "msg": "stage_end:FW_LOAD", "fields": {"ok": true, "ms": 85}}
+{"ts": "2026-01-29T18:46:38.398371+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_start:INIT", "fields": {}}
+{"ts": "2026-01-29T18:46:38.470161+00:00", "host": "host_00", "component": "bringup", "stage": "INIT", "level": "INFO", "msg": "stage_end:INIT", "fields": {"ok": true, "ms": 71}}
+{"ts": "2026-01-29T18:46:38.470894+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_start:ENUM", "fields": {}}
+{"ts": "2026-01-29T18:46:38.536324+00:00", "host": "host_00", "component": "bringup", "stage": "ENUM", "level": "INFO", "msg": "stage_end:ENUM", "fields": {"ok": true, "ms": 65}}
+{"ts": "2026-01-29T18:46:38.537031+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_start:MEM_TRAIN", "fields": {}}
+{"ts": "2026-01-29T18:46:38.629370+00:00", "host": "host_00", "component": "bringup", "stage": "MEM_TRAIN", "level": "INFO", "msg": "stage_end:MEM_TRAIN", "fields": {"ok": true, "ms": 92}}
+{"ts": "2026-01-29T18:46:38.630162+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_start:READY", "fields": {}}
+{"ts": "2026-01-29T18:46:38.630461+00:00", "host": "host_00", "component": "bringup", "stage": "READY", "level": "INFO", "msg": "stage_end:READY", "fields": {"ok": true, "ms": 0}}

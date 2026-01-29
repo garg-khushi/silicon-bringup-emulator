@@ -1,0 +1,4 @@
+test,ok,details
+boot_reaches_ready,True,bringup sequence
+pcie_device_count_matches,True,reg 0x100 got=2 expected=2
+dram_training_done,True,state[mem_trained] got=True expected=True

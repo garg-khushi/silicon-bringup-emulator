@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "silicon-bringup-emulator"
+version = "0.1.0"
+description = "Silicon bring-up and validation emulator for data-center ASIC workflows"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "pandas",
+  "matplotlib",
+  "rich",
+  "typer",
+  "pydantic",
+  "tabulate",
+  "pyyaml",
+]
+
+[project.scripts]
+bringup = "bringup_emulator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

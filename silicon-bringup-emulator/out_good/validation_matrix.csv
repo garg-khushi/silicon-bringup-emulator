@@ -1,0 +1,7 @@
+test,ok,details
+ecc_ce_below_threshold,False,bringup_not_run_yet
+pcie_aer_below_threshold,False,bringup_not_run_yet
+temp_below_limit,False,bringup_not_run_yet
+boot_reaches_ready,True,bringup sequence
+pcie_device_count_matches,True,reg 0x100 got=2 expected=2
+dram_training_done,True,state[mem_trained] got=True expected=True

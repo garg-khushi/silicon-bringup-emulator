@@ -1,0 +1,3 @@
+{"ts": "2026-01-29T18:52:02.523055+00:00", "host": "host_00", "component": "validation", "stage": "TEST", "level": "ERROR", "msg": "bringup_not_run_yet", "fields": {"test": "ecc_ce_below_threshold"}}
+{"ts": "2026-01-29T18:52:02.523394+00:00", "host": "host_00", "component": "validation", "stage": "TEST", "level": "ERROR", "msg": "bringup_not_run_yet", "fields": {"test": "pcie_aer_below_threshold"}}
+{"ts": "2026-01-29T18:52:02.523451+00:00", "host": "host_00", "component": "validation", "stage": "TEST", "level": "ERROR", "msg": "bringup_not_run_yet", "fields": {"test": "temp_below_limit"}}

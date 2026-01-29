@@ -1,0 +1,55 @@
+seed: 42
+platform:
+  host: "host_00"
+  has_pcie: true
+  has_dram: true
+  dram_type: "DDR5"
+  pcie_devices: 2
+  firmware_version: "fw_0.1.0"
+
+faults:
+  # set enabled:false to disable faults for "good silicon" baseline
+  - name: "ecc_burst"
+    enabled: false
+    when_stage: "MEM_TRAIN"
+    ecc_ce_add: 50
+
+  - name: "pcie_aer_storm"
+    enabled: false
+    when_stage: "ENUM"
+    pcie_aer_add: 200
+
+  - name: "thermal_throttle"
+    enabled: false
+    when_stage: "MEM_TRAIN"
+    temp_c_set: 92
+    freq_ghz_set: 1.4
+
+tests:
+  - name: "boot_reaches_ready"
+    type: "bringup"
+
+  - name: "pcie_device_count_matches"
+    type: "assert_reg"
+    addr: 0x0100
+    equals: 2
+
+  - name: "dram_training_done"
+    type: "assert_state"
+    key: "mem_trained"
+    equals: true
+
+  - name: "ecc_ce_below_threshold"
+    type: "assert_reg_leq"
+    addr: 0x0200
+    leq: 10
+
+  - name: "pcie_aer_below_threshold"
+    type: "assert_reg_leq"
+    addr: 0x0300
+    leq: 20
+
+  - name: "temp_below_limit"
+    type: "assert_reg_leq"
+    addr: 0x0400
+    leq: 850
